@@ -1,0 +1,49 @@
+body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #141e30, #243b55);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+        }
+
+        /* Animated Heading */
+        h1 {
+            margin-top: 50px;
+            font-size: 50px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #00ffcc;
+            }
+            to {
+                text-shadow: 0 0 30px #ff00ff;
+            }
+        }
+
+        /* Gaming Logo */
+        .logo {
+            width: 120px;
+            margin-top: 20px;
+        }
+
+        /* Download Button */
+        .download-btn {
+            margin-top: 40px;
+            padding: 15px 30px;
+            font-size: 18px;
+            background: #ff5722;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+       
+
+        .download-btn:hover {
+            background: #e64a19;
+            transform: scale(1.1);
+        }
